@@ -1,6 +1,6 @@
 ### Hi there, I'm Chiraz 👋
 
-**CS Student & Software Developer | Focused on NLP & Web/Mobile Development**
+**CS Student & Developer | NLP & Applied Machine Learning**
 
 I am a Computer Science undergraduate and developer based in Algeria, focused on building practical web tools, applications, and exploring natural language processing.
 
