@@ -1,8 +1,8 @@
 ### Hi there, I'm Chiraz 👋
 
-**Tech-obsessed | Building useful tools and applications for fun.**
+**CS Student & Software Developer | Focused on NLP & Web/Mobile Development**
 
-I'm Chiraz, a Computer Science undergraduate and a freelance developer based in Algeria. I love building tools and apps that are actually useful to people.
+I am a Computer Science undergraduate and developer based in Algeria, focused on building practical web tools, applications, and exploring natural language processing.
 
 ### 🛠️ My Tech Stack & Tools
 
