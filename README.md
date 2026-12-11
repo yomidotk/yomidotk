@@ -11,6 +11,5 @@ I am a Computer Science undergraduate and developer based in Algeria, focused on
 
 ### 📫 Let's Connect!
 
-* **Portfolio:** [shirazdev.tech](https://shirazdev.tech)
-* **Showcase:** [FullDReady.tech](https://fulldready.tech)
+* **Portfolio:** [gitmice.com](https://gitmice.com/)
 * **LinkedIn:** [Chiraz on LinkedIn](https://www.linkedin.com/in/shiraz-887844407/)
